@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables & cookies (jangan di-commit!)
+.env
+cookies.json
+
+# Jupyter & Python cache
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Output data (hapus komentar jika tidak ingin menyimpan dataset di git)
+# data/
+
