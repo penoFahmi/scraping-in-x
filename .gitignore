@@ -2,9 +2,10 @@
 .venv/
 venv/
 
-# Environment variables & cookies (jangan di-commit!)
+# Environment variables, cookies & Chrome profile (jangan di-commit!)
 .env
 cookies.json
+chrome_profile/
 
 # Jupyter & Python cache
 .ipynb_checkpoints/
@@ -13,4 +14,3 @@ __pycache__/
 
 # Output data (hapus komentar jika tidak ingin menyimpan dataset di git)
 # data/
-
